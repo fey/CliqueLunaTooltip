@@ -1,0 +1,7 @@
+## Interface: 11200
+## Title: Clique Luna Tooltip
+## Notes: Shows Clique bindings in a tooltip on LunaUnitFrames (Puppeteer-style)
+## Notes-ruRU: Показывает бинды Clique в подсказке на фреймах LunaUnitFrames (в стиле Puppeteer)
+## Dependencies: Clique, LunaUnitFrames
+
+CliqueLunaTooltip.lua
